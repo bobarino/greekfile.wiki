@@ -16,3 +16,7 @@ $ create role myapp with createdb login password 'password1';
 
 Get openssl<br>
 $ rvm pkg install openssl
+
+Setup<br>
+$ rake db:migrate
+$ rake db:setup
