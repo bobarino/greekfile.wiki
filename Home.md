@@ -8,7 +8,7 @@ $ ./configure<br>
 $ make<br>
 $ sudo make install<br>
 
-<a href="http://www.enterprisedb.com/crossover-thankyou">Download PostgreSQL</a>
+<a href="http://www.enterprisedb.com/crossover-thankyou">Download PostgreSQL</a><br>
 $ gem install pg<br>
 $ gem install rails<br>
 $ sudo su - postgres<br>
