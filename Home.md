@@ -12,11 +12,13 @@ $ gem install pg<br>
 $ gem install rails<br>
 $ sudo su - postgres<br>
 $ psql<br>
-$ create role myapp with createdb login password 'password1';
+$ create role myapp with createdb login password 'password1';<br>
 
 Get openssl<br>
-$ rvm pkg install openssl
+$ rvm pkg install openssl<br>
 
 Setup<br>
-$ rake db:migrate
-$ rake db:setup
+$ rake db:migrate<br>
+$ rake db:setup<br>
+Start server<br>
+$ rails server
