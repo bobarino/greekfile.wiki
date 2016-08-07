@@ -1,5 +1,6 @@
 Welcome to the greekfile wiki!
 
+<a href="https://www.digitalocean.com/community/tutorials/how-to-setup-ruby-on-rails-with-postgres">Guide</a><br>
 Setup- <a href="https://www.ruby-lang.org/en/documentation/installation/#rvm">Ruby RVM</a>
 
 <a href="https://www.ruby-lang.org/en/downloads/">Download Ruby</a> and run these commands:<br>
@@ -20,5 +21,6 @@ $ rvm pkg install openssl<br>
 Setup<br>
 $ rake db:migrate<br>
 $ rake db:setup<br>
+
 Start server<br>
-$ rails server
+$ rails server<br>
