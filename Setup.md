@@ -24,3 +24,6 @@ $ rake db:setup<br>
 
 Start server<br>
 $ rails server<br>
+
+GEM SETUP:<br>
+Ultrahook- $ ultrahook stripe 3000
