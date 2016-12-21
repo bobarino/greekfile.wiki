@@ -1,7 +1,7 @@
 Welcome to the greekfile wiki!<br>
 
-Start Ultrahook
-Start Postico
-Start Rails Server
+Start Ultrahook<br>
+Start Postico<br>
+Start Rails Server<br><br>
 
 Web Address- subdomain.lvh.me:3000
